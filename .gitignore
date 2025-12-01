@@ -1,0 +1,15 @@
+# 忽略 IDEA 配置文件夹（PyCharm 等 JetBrains IDE 生成）
+.idea/
+# 忽略 Python 虚拟环境文件夹
+.venv/
+
+# 可选补充：Python 项目常见忽略项（按需添加）
+__pycache__/  # Python 编译生成的字节码文件夹
+*.pyc         # 编译后的 .pyc 文件
+*.pyo         # 旧版字节码文件
+*.pyd         # Windows 下的编译文件
+dist/         # 打包生成的文件夹
+build/        # 构建文件夹
+*.egg-info/   # 包信息文件夹
+.env          # 环境变量配置文件
+*.log         # 日志文件
